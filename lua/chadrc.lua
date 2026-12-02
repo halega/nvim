@@ -14,6 +14,15 @@ M.base46 = {
   -- },
 }
 
+M.ui = {
+  cmp = {
+    format_colors = {
+      tailwind = true,
+      icon = "󱓻", -- optional: requires a Nerd Font
+    },
+  },
+}
+
 M.term = {
   sizes = {
     vsp = 0.3,
@@ -34,6 +43,7 @@ M.mason = {
     "goimports",
     "delve",
     "templ",
+    "tailwindcss-language-server",
   },
 }
 
